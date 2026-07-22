@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(netstat -ano)",
+      "Bash(nohup python manage.py runserver 127.0.0.1:8000 --noreload)",
+      "Bash(echo \"PID=$!\")",
+      "Read(//c/Users/mhari/AppData/Local/Temp/claude/c--Users-mhari-api-crud-dashboard/d5d30b13-0d4b-4334-8e25-9d54011f6519/scratchpad/**)",
+      "Bash(mkdir -p \"/c/Users/mhari/AppData/Local/Temp/claude/c--Users-mhari-api-crud-dashboard/d5d30b13-0d4b-4334-8e25-9d54011f6519/scratchpad\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8000/login/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} -> %{redirect_url}\\\\n\" http://127.0.0.1:8000/)",
+      "Bash(DJANGO_SUPERUSER_PASSWORD=demopass123 python manage.py shell -c ' *)",
+      "Bash(python manage.py shell -c ' *)",
+      "Bash(python manage.py test apitester -v 1)",
+      "Bash(pkill -f \"manage.py runserver\")",
+      "Bash(cat \"/c/Users/mhari/AppData/Local/Temp/claude/c--Users-mhari-api-crud-dashboard/d5d30b13-0d4b-4334-8e25-9d54011f6519/scratchpad/runserver.log\" *)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8000 -ErrorAction SilentlyContinue | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Get-Process -Id $_ | Select-Object Id, ProcessName, Path })",
+      "PowerShell(Stop-Process -Id 20120,7388 -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 8000 -ErrorAction SilentlyContinue)",
+      "Bash(rm -f \"/c/Users/mhari/AppData/Local/Temp/claude/c--Users-mhari-api-crud-dashboard/d5d30b13-0d4b-4334-8e25-9d54011f6519/scratchpad/runserver.log\")",
+      "Bash(head -c 2000 /tmp/tester_result.html)",
+      "Read(//tmp/**)",
+      "Bash(grep -o '200 OK\\\\|\"name\": \"[^\"]*\"\\\\|\"email\": \"[^\"]*\"\\\\|ms<' /tmp/tester_result.html | head -6 *)",
+      "Bash(where psql *)",
+      "Read(//c/Program Files/PostgreSQL//**)",
+      "Read(//c/Program Files/PostgreSQL/18/bin//**)",
+      "Read(//c/Program Files/PostgreSQL/18/data/**)",
+      "Bash(grep -v \"^\\\\s*$\")",
+      "Bash(python manage.py check)",
+      "Bash(python manage.py migrate)",
+      "Bash(PGPASSWORD=api_crud_dashboard \"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -U api_crud_dashboard -h localhost -d api_crud_dashboard -c \"SELECT has_schema_privilege\\('api_crud_dashboard', 'public', 'CREATE'\\) AS can_create, current_database\\(\\), current_user;\")",
+      "Bash(PGPASSWORD=api_crud_dashboard \"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -U api_crud_dashboard -h localhost -d api_crud_dashboard -c \"SELECT has_schema_privilege\\('api_crud_dashboard', 'public', 'CREATE'\\) AS can_create;\")",
+      "Bash(python manage.py fetch_users)",
+      "Bash(PGPASSWORD=api_crud_dashboard \"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -U api_crud_dashboard -h localhost -d api_crud_dashboard -c \"SELECT json_id, name, email FROM apitester_remoteuser ORDER BY json_id LIMIT 5;\")",
+      "Bash(PGPASSWORD=api_crud_dashboard \"/c/Program Files/PostgreSQL/18/bin/psql.exe\" -U api_crud_dashboard -h localhost -d api_crud_dashboard -c \"\\\\dt\")",
+      "Bash(python manage.py test apitester.tests.test_api_tester -v 2)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git config *)"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
